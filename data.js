@@ -1,7 +1,7 @@
 export const MBTI_TYPES = [
   {
     code: "INTJ",
-    title: "Strategist",
+    title: "Architect",
     strengths: ["long-range planning", "pattern recognition", "independent judgment"],
     risks: ["can dismiss emotions", "can appear rigid", "may over-trust their own model"],
     communication: "direct, sparse, and future-focused",
@@ -9,7 +9,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "INTP",
-    title: "Analyst",
+    title: "Logician",
     strengths: ["systems thinking", "idea generation", "finding hidden flaws"],
     risks: ["can drift into abstraction", "may delay decisions", "can detach from execution"],
     communication: "curious, probing, and logic-first",
@@ -25,7 +25,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ENTP",
-    title: "Challenger",
+    title: "Debater",
     strengths: ["creative problem-solving", "adaptability", "challenging stale thinking"],
     risks: ["can create churn", "may lose interest in follow-through", "can argue for sport"],
     communication: "fast, playful, and debate-oriented",
@@ -33,7 +33,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "INFJ",
-    title: "Guide",
+    title: "Advocate",
     strengths: ["pattern reading in people", "mission alignment", "quiet influence"],
     risks: ["can internalize tension", "may become idealistic", "can avoid direct conflict too long"],
     communication: "calm, intentional, and meaning-focused",
@@ -41,7 +41,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "INFP",
-    title: "Idealist",
+    title: "Mediator",
     strengths: ["values clarity", "creative empathy", "individual understanding"],
     risks: ["can withdraw under pressure", "may personalize criticism", "can resist hard systems"],
     communication: "gentle, reflective, and personal",
@@ -49,7 +49,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ENFJ",
-    title: "Catalyst",
+    title: "Protagonist",
     strengths: ["mobilizing people", "relationship management", "culture shaping"],
     risks: ["can overextend for harmony", "may over-involve themselves", "can push consensus too hard"],
     communication: "warm, persuasive, and people-centered",
@@ -57,7 +57,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ENFP",
-    title: "Spark",
+    title: "Campaigner",
     strengths: ["energy", "possibility thinking", "connecting ideas and people"],
     risks: ["can scatter focus", "may avoid routine", "can overpromise"],
     communication: "energetic, expressive, and possibility-heavy",
@@ -65,7 +65,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ISTJ",
-    title: "Inspector",
+    title: "Logistician",
     strengths: ["reliability", "process discipline", "operational consistency"],
     risks: ["can resist change", "may become overly strict", "can undervalue ambiguity"],
     communication: "clear, factual, and restrained",
@@ -73,7 +73,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ISFJ",
-    title: "Protector",
+    title: "Defender",
     strengths: ["follow-through", "support", "practical care for the team"],
     risks: ["can absorb too much", "may avoid pushing back", "can stick to known paths too long"],
     communication: "measured, considerate, and detail-aware",
@@ -81,7 +81,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ESTJ",
-    title: "Operator",
+    title: "Executive",
     strengths: ["execution", "clarity of standards", "driving order"],
     risks: ["can become controlling", "may undervalue nuance", "can push process over people"],
     communication: "firm, explicit, and decisive",
@@ -89,7 +89,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ESFJ",
-    title: "Coordinator",
+    title: "Consul",
     strengths: ["social cohesion", "responsiveness", "keeping people aligned"],
     risks: ["can be approval-seeking", "may smooth over real tension", "can over-index on group comfort"],
     communication: "friendly, direct, and relationship-aware",
@@ -97,7 +97,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ISTP",
-    title: "Troubleshooter",
+    title: "Virtuoso",
     strengths: ["calm under pressure", "practical problem-solving", "fast technical adjustment"],
     risks: ["can disengage emotionally", "may resist control", "can under-communicate"],
     communication: "brief, practical, and situational",
@@ -105,7 +105,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ISFP",
-    title: "Adapter",
+    title: "Adventurer",
     strengths: ["steady presence", "taste and instinct", "support through action"],
     risks: ["can avoid direct tension", "may resist rigid systems", "can hold reactions inside"],
     communication: "low-key, personal, and tactful",
@@ -113,7 +113,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ESTP",
-    title: "Driver",
+    title: "Entrepreneur",
     strengths: ["fast action", "risk tolerance", "making things happen now"],
     risks: ["can skip reflection", "may provoke conflict", "can chase short-term wins"],
     communication: "confident, rapid, and blunt",
@@ -121,7 +121,7 @@ export const MBTI_TYPES = [
   },
   {
     code: "ESFP",
-    title: "Connector",
+    title: "Entertainer",
     strengths: ["morale", "adaptability", "reading the room in real time"],
     risks: ["can lose focus", "may avoid unpleasant structure", "can under-plan"],
     communication: "engaging, spontaneous, and people-attuned",
