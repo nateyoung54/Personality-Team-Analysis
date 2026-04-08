@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Personality Diagnostic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Team Personality Diagnostic</p>
+      <h1>See the team before the team happens.</h1>
+      <p class="hero-copy">Enter names and MBTI types. Get the likely strengths, friction, blind spots, and what this group needs to work well.</p>
+    </section>
+
+    <section class="panel controls-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Build the team</h2>
+          <p>Simple in. Useful out.</p>
+        </div>
+        <label class="team-size-control">
+          <span>Team size</span>
+          <select id="team-size" aria-label="Team size"></select>
+        </label>
+      </div>
+
+      <form id="team-form" class="team-form">
+        <div id="team-members" class="team-members"></div>
+        <div class="form-actions">
+          <button id="analyze-button" class="primary-button" type="submit">Analyze team</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results-panel" class="panel results-panel hidden" aria-live="polite">
+      <div class="results-header">
+        <div>
+          <p class="eyebrow">Results</p>
+          <h2 id="results-title">Team diagnostic</h2>
+        </div>
+        <p class="results-subtitle">One-page readout. No filler.</p>
+      </div>
+
+      <div id="results-summary" class="results-summary"></div>
+      <div id="results-grid" class="results-grid"></div>
+      <p class="disclaimer">Use this as a working-style guide, not a scientific assessment or hiring decision tool.</p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
